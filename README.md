@@ -25,7 +25,7 @@ Example Result.
 1. Clone this repository into your ComfyUI custom nodes directory:
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/benjiyaya/ComfyUI-KokoroTTS
+git clone https://github.com/secritflower05/KokoroTTS-ComfyUI-.git
 ```
 
 2. Download required model files:
@@ -92,9 +92,3 @@ Error messages will be logged with detailed information to help troubleshoot any
 
 kokoro-onnx: MIT
 kokoro model: Apache 2.0
-
-## Credits
-
-- Kokoro TTS Engine: [Include credits for the original Kokoro TTS project]
-- ComfyUI: https://github.com/comfyanonymous/ComfyUI
-- ComfyUI-BS_Kokoro-onnx https://github.com/Burgstall-labs/ComfyUI-BS_Kokoro-onnx
